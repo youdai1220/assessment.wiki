@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chorome でしか動作しません。
+
+### 診断結果
+[https://github.com/youdai1220/assessment/wiki/Results](Results)
